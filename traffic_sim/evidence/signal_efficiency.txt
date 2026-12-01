@@ -1,0 +1,18 @@
+Where each strategy spends its time
+-----------------------------------
+Every phase change costs YELLOW + ALL_RED (3 + 1 = 4 s) during which nobody moves.
+One run of 600 simulated seconds, seed 3.
+
+Strategy          Traffic    Phase changes  Mean green (s)  Time not green
+fixed-time        Normal                20            26.0             13%
+queue-responsive  Normal                36            12.6             25%
+vehicle-actuated  Normal                33            14.2             22%
+fixed-time        Peak                  20            26.0             13%
+queue-responsive  Peak                  37            12.2             25%
+vehicle-actuated  Peak                  29            16.7             19%
+fixed-time        Uneven                20            26.0             13%
+queue-responsive  Uneven                34            13.3             25%
+vehicle-actuated  Uneven                33            14.2             22%
+fixed-time        Chaos                 20            26.0             13%
+queue-responsive  Chaos                 34            13.3             24%
+vehicle-actuated  Chaos                 17            31.3             11%

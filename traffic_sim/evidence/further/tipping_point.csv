@@ -1,0 +1,93 @@
+load_pct,strategy,mean_wait_s,ci95_s
+10,fixed-time,10.42,0.52
+10,fixed-time (Webster),7.66,0.26
+10,queue-responsive,6.44,0.63
+10,vehicle-actuated,6.76,0.56
+15,fixed-time,10.71,0.6
+15,fixed-time (Webster),7.92,0.43
+15,queue-responsive,7.17,0.47
+15,vehicle-actuated,7.15,0.61
+20,fixed-time,11.4,0.4
+20,fixed-time (Webster),8.17,0.39
+20,queue-responsive,7.59,0.42
+20,vehicle-actuated,7.89,0.54
+25,fixed-time,12.06,0.37
+25,fixed-time (Webster),8.53,0.28
+25,queue-responsive,8.39,0.42
+25,vehicle-actuated,8.03,0.54
+30,fixed-time,12.35,0.36
+30,fixed-time (Webster),8.94,0.38
+30,queue-responsive,9.03,0.55
+30,vehicle-actuated,8.55,0.48
+35,fixed-time,12.86,0.43
+35,fixed-time (Webster),9.42,0.39
+35,queue-responsive,9.31,0.33
+35,vehicle-actuated,9.0,0.42
+40,fixed-time,13.22,0.34
+40,fixed-time (Webster),10.18,0.56
+40,queue-responsive,9.87,0.64
+40,vehicle-actuated,9.91,0.48
+45,fixed-time,13.85,0.51
+45,fixed-time (Webster),11.29,0.76
+45,queue-responsive,10.55,0.49
+45,vehicle-actuated,10.82,0.65
+50,fixed-time,14.45,0.36
+50,fixed-time (Webster),12.64,1.14
+50,queue-responsive,11.73,0.8
+50,vehicle-actuated,12.44,0.92
+55,fixed-time,15.43,0.46
+55,fixed-time (Webster),14.35,1.64
+55,queue-responsive,13.57,0.99
+55,vehicle-actuated,13.9,1.37
+60,fixed-time,16.46,0.69
+60,fixed-time (Webster),16.66,1.98
+60,queue-responsive,16.93,2.52
+60,vehicle-actuated,16.98,1.78
+65,fixed-time,18.48,1.27
+65,fixed-time (Webster),19.02,2.58
+65,queue-responsive,21.68,3.8
+65,vehicle-actuated,22.44,3.36
+70,fixed-time,20.56,2.35
+70,fixed-time (Webster),22.76,3.25
+70,queue-responsive,31.74,6.82
+70,vehicle-actuated,25.65,4.47
+75,fixed-time,27.21,4.69
+75,fixed-time (Webster),29.32,5.94
+75,queue-responsive,46.37,9.86
+75,vehicle-actuated,38.3,6.42
+80,fixed-time,34.45,6.11
+80,fixed-time (Webster),35.34,7.02
+80,queue-responsive,62.52,9.87
+80,vehicle-actuated,43.98,8.24
+85,fixed-time,48.09,6.82
+85,fixed-time (Webster),45.01,6.53
+85,queue-responsive,81.96,8.95
+85,vehicle-actuated,57.63,8.1
+90,fixed-time,62.18,7.34
+90,fixed-time (Webster),55.04,6.79
+90,queue-responsive,98.89,7.57
+90,vehicle-actuated,70.61,8.07
+95,fixed-time,75.89,7.63
+95,fixed-time (Webster),62.66,5.82
+95,queue-responsive,112.03,7.26
+95,vehicle-actuated,79.61,8.53
+100,fixed-time,93.39,7.4
+100,fixed-time (Webster),78.7,6.26
+100,queue-responsive,127.8,6.55
+100,vehicle-actuated,93.33,9.27
+105,fixed-time,108.63,7.04
+105,fixed-time (Webster),92.61,6.59
+105,queue-responsive,141.59,6.49
+105,vehicle-actuated,101.54,6.72
+110,fixed-time,121.79,7.26
+110,fixed-time (Webster),105.86,6.81
+110,queue-responsive,153.84,6.71
+110,vehicle-actuated,112.05,7.8
+115,fixed-time,133.77,5.81
+115,fixed-time (Webster),118.15,5.31
+115,queue-responsive,164.35,5.26
+115,vehicle-actuated,121.59,7.2
+120,fixed-time,145.99,6.36
+120,fixed-time (Webster),129.64,6.01
+120,queue-responsive,175.85,5.21
+120,vehicle-actuated,133.61,6.57

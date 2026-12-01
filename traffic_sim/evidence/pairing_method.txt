@@ -1,0 +1,15 @@
+Fair comparison method
+---------------------
+Each strategy faces the same arrival patterns because the same random seed is used for each strategy within a scenario (paired seeds).
+Arrivals, turn choices and red-light decisions use three separate random streams from the same seed, so a given seed produces identical traffic and identical left/straight/right intentions under every behaviour mode. Only the drivers' obedience changes.
+Design: 3 strategies x 4 scenarios x 3 behaviour modes x 10 seeds = 360 runs.
+Run length: 600 simulated seconds per run.
+Turn split: {'left': 0.25, 'straight': 0.55, 'right': 0.2}
+Service ticks on green: {'left': 1, 'straight': 1, 'right': 2}
+
+Driver behaviour modes
+Mode | Free left on red | Jump red after (s) | Share who jump | Meaning
+-----|------------------|--------------------|----------------|--------
+Rule-following | no | 0 | 0.00 | Nobody enters on red. Left turns still happen, but only on green.
+Free-left | yes | 0 | 0.00 | Left turns may filter on red if the box is clear. Straight and right wait.
+Real-world | yes | 25 | 0.35 | Free lefts with give-way, plus some right-turners who jump after a long red.

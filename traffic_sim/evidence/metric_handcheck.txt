@@ -1,0 +1,41 @@
+Hand-check example (metric formulas)
+====================================
+
+Suppose in a short run:
+- 4 vehicles exit with wait times 10, 12, 8, 10 seconds
+- Queue-length samples each tick (mean across 4 approaches): 2.0, 2.5, 3.0
+- Run length = 120 simulated seconds
+- Vehicles exited = 4
+
+average_waiting_time_s
+  = (10+12+8+10) / 4 = 10.0 s
+
+average_queue_length_vehicles
+  = (2.0+2.5+3.0) / 3 = 2.5 vehicles
+
+throughput_vehicles_per_hour
+  = 4 / (120/3600) = 4 * 30 = 120 vph
+
+The program uses the same formulas in sim/metrics.py.
+
+Per-movement waiting time
+=========================
+The same average is also kept separately for each turning movement. If the four
+vehicles above were:
+- left turn, waited 10 s
+- straight, waited 12 s
+- right turn, waited 8 s
+- right turn, waited 10 s
+
+then:
+  average_wait_left_s     = 10 / 1 = 10.0 s
+  average_wait_straight_s = 12 / 1 = 12.0 s
+  average_wait_right_s    = (8+10) / 2 = 9.0 s
+
+Cars entering on red
+====================
+free_left_on_red and right_turns_on_red are plain counts of how many vehicles
+left while their own light was red, split by the reason the behaviour mode
+allowed it. red_light_violations counts anything that left on red without a
+reason, so it should always be 0 — it is a check that the model is correct, not
+a measure of driver behaviour.
