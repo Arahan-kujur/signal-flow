@@ -1,0 +1,78 @@
+-Headless collision check on the Godot visual demo
+Run with: godot --headless --path . res://scenes/overlap_check.tscn
+Date: 
+27 Sep 2026
+
+Every strategy x driver behaviour x seed combination is stepped at a fixed 60
+frames a second and every pair of cars is tested for overlap using a separating-
+axis test on the two car bodies. The seeds are fixed so the run repeats.
+
+Both Peak and Chaos traffic are tested. Chaos is the one that matters: it puts
+more cars into the junction than it can ever clear, so if the give-way rules were
+wrong, that is where cars would start driving through each other.
+
+Peak / fixed-time / Rule-following / seed 1234             cleared  43, on screen 39, gave way   7, worst stall 0.0s
+Chaos / fixed-time / Rule-following / seed 1234            cleared  43, on screen 116, gave way   2, worst stall 0.0s
+Peak / fixed-time / Rule-following / seed 4321             cleared  42, on screen 21, gave way   9, worst stall 0.0s
+Chaos / fixed-time / Rule-following / seed 4321            cleared  48, on screen 79, gave way   6, worst stall 0.0s
+Peak / fixed-time / Rule-following / seed 777              cleared  46, on screen 33, gave way   9, worst stall 0.0s
+Chaos / fixed-time / Rule-following / seed 777             cleared  49, on screen 89, gave way   8, worst stall 0.0s
+Peak / fixed-time / Free-left / seed 1234                  cleared  47, on screen 35, gave way   9, worst stall 0.0s
+Chaos / fixed-time / Free-left / seed 1234                 cleared  43, on screen 116, gave way   2, worst stall 0.0s
+Peak / fixed-time / Free-left / seed 4321                  cleared  42, on screen 21, gave way  10, worst stall 0.0s
+Chaos / fixed-time / Free-left / seed 4321                 cleared  48, on screen 79, gave way   6, worst stall 0.0s
+Peak / fixed-time / Free-left / seed 777                   cleared  47, on screen 32, gave way   9, worst stall 0.0s
+Chaos / fixed-time / Free-left / seed 777                  cleared  48, on screen 90, gave way   7, worst stall 0.0s
+Peak / fixed-time / Real-world / seed 1234                 cleared  40, on screen 42, gave way   7, worst stall 0.0s
+Chaos / fixed-time / Real-world / seed 1234                cleared  43, on screen 116, gave way   2, worst stall 0.0s
+Peak / fixed-time / Real-world / seed 4321                 cleared  45, on screen 18, gave way  13, worst stall 0.0s
+Chaos / fixed-time / Real-world / seed 4321                cleared  49, on screen 78, gave way   6, worst stall 0.0s
+Peak / fixed-time / Real-world / seed 777                  cleared  47, on screen 32, gave way  10, worst stall 0.0s
+Chaos / fixed-time / Real-world / seed 777                 cleared  48, on screen 90, gave way   7, worst stall 0.0s
+Peak / queue-responsive / Rule-following / seed 1234       cleared  43, on screen 39, gave way  10, worst stall 0.0s
+Chaos / queue-responsive / Rule-following / seed 1234      cleared  48, on screen 111, gave way   3, worst stall 0.0s
+Peak / queue-responsive / Rule-following / seed 4321       cleared  39, on screen 24, gave way   8, worst stall 0.0s
+Chaos / queue-responsive / Rule-following / seed 4321      cleared  51, on screen 76, gave way   7, worst stall 0.0s
+Peak / queue-responsive / Rule-following / seed 777        cleared  46, on screen 33, gave way  10, worst stall 0.0s
+Chaos / queue-responsive / Rule-following / seed 777       cleared  53, on screen 85, gave way  12, worst stall 0.0s
+Peak / queue-responsive / Free-left / seed 1234            cleared  44, on screen 38, gave way  10, worst stall 0.0s
+Chaos / queue-responsive / Free-left / seed 1234           cleared  48, on screen 111, gave way   3, worst stall 0.0s
+Peak / queue-responsive / Free-left / seed 4321            cleared  39, on screen 24, gave way   7, worst stall 0.0s
+Chaos / queue-responsive / Free-left / seed 4321           cleared  54, on screen 73, gave way   9, worst stall 0.0s
+Peak / queue-responsive / Free-left / seed 777             cleared  46, on screen 33, gave way  11, worst stall 0.0s
+Chaos / queue-responsive / Free-left / seed 777            cleared  52, on screen 86, gave way   7, worst stall 0.0s
+Peak / queue-responsive / Real-world / seed 1234           cleared  48, on screen 34, gave way  12, worst stall 0.0s
+Chaos / queue-responsive / Real-world / seed 1234          cleared  48, on screen 111, gave way   3, worst stall 0.0s
+Peak / queue-responsive / Real-world / seed 4321           cleared  43, on screen 20, gave way  11, worst stall 0.0s
+Chaos / queue-responsive / Real-world / seed 4321          cleared  54, on screen 73, gave way   9, worst stall 0.0s
+Peak / queue-responsive / Real-world / seed 777            cleared  46, on screen 33, gave way  11, worst stall 0.0s
+Chaos / queue-responsive / Real-world / seed 777           cleared  52, on screen 86, gave way   7, worst stall 0.0s
+Peak / vehicle-actuated / Rule-following / seed 1234       cleared  49, on screen 33, gave way  15, worst stall 0.0s
+Chaos / vehicle-actuated / Rule-following / seed 1234      cleared  41, on screen 118, gave way   2, worst stall 0.0s
+Peak / vehicle-actuated / Rule-following / seed 4321       cleared  42, on screen 21, gave way  10, worst stall 0.0s
+Chaos / vehicle-actuated / Rule-following / seed 4321      cleared  48, on screen 79, gave way   6, worst stall 0.0s
+Peak / vehicle-actuated / Rule-following / seed 777        cleared  47, on screen 32, gave way  10, worst stall 0.0s
+Chaos / vehicle-actuated / Rule-following / seed 777       cleared  50, on screen 88, gave way   7, worst stall 0.0s
+Peak / vehicle-actuated / Free-left / seed 1234            cleared  47, on screen 35, gave way  15, worst stall 0.0s
+Chaos / vehicle-actuated / Free-left / seed 1234           cleared  41, on screen 118, gave way   2, worst stall 0.0s
+Peak / vehicle-actuated / Free-left / seed 4321            cleared  42, on screen 21, gave way   7, worst stall 0.0s
+Chaos / vehicle-actuated / Free-left / seed 4321           cleared  48, on screen 79, gave way   6, worst stall 0.0s
+Peak / vehicle-actuated / Free-left / seed 777             cleared  47, on screen 32, gave way  12, worst stall 0.0s
+Chaos / vehicle-actuated / Free-left / seed 777            cleared  49, on screen 89, gave way   8, worst stall 0.0s
+Peak / vehicle-actuated / Real-world / seed 1234           cleared  47, on screen 35, gave way  15, worst stall 0.0s
+Chaos / vehicle-actuated / Real-world / seed 1234          cleared  41, on screen 118, gave way   2, worst stall 0.0s
+Peak / vehicle-actuated / Real-world / seed 4321           cleared  44, on screen 19, gave way  14, worst stall 0.0s
+Chaos / vehicle-actuated / Real-world / seed 4321          cleared  48, on screen 79, gave way   6, worst stall 0.0s
+Peak / vehicle-actuated / Real-world / seed 777            cleared  47, on screen 32, gave way  12, worst stall 0.0s
+Chaos / vehicle-actuated / Real-world / seed 777           cleared  49, on screen 89, gave way   8, worst stall 0.0s
+--- overlap check ---
+cases: 54 x 40 simulated seconds
+pairwise checks: 115128246
+closest two cars ever came (centre to centre): 3.400 in Chaos / fixed-time / Rule-following / seed 1234
+car body is 2.9 long, 1.5 wide
+overlapping pairs: 0
+cars off the road: 0
+cars that drove right through: 2499 (fewest in one case: 39 in Peak / queue-responsive / Rule-following / seed 4321)
+cars that gave way at the stop line: 436
+longest a car sat still mid-crossing: 0.0s - Chaos / queue-responsive / Rule-following / seed 1234 (car #75 S/straight)
+RESULT: PASS

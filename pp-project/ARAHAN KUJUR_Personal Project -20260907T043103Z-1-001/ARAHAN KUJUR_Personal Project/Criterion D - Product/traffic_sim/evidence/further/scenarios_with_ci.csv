@@ -1,0 +1,61 @@
+scenario,strategy,metric,mean,ci95
+Normal,fixed-time,average_waiting_time_s,12.63,0.37
+Normal,fixed-time,average_queue_length_vehicles,1.53,0.08
+Normal,fixed-time,throughput_vehicles_per_hour,1719.6,61.74
+Normal,fixed-time (Webster),average_waiting_time_s,9.24,0.32
+Normal,fixed-time (Webster),average_queue_length_vehicles,1.11,0.06
+Normal,fixed-time (Webster),throughput_vehicles_per_hour,1728.0,64.27
+Normal,queue-responsive,average_waiting_time_s,9.18,0.68
+Normal,queue-responsive,average_queue_length_vehicles,1.1,0.09
+Normal,queue-responsive,throughput_vehicles_per_hour,1723.8,65.18
+Normal,vehicle-actuated,average_waiting_time_s,8.68,0.48
+Normal,vehicle-actuated,average_queue_length_vehicles,1.04,0.07
+Normal,vehicle-actuated,throughput_vehicles_per_hour,1723.2,62.65
+Peak,fixed-time,average_waiting_time_s,15.41,0.37
+Peak,fixed-time,average_queue_length_vehicles,3.09,0.12
+Peak,fixed-time,throughput_vehicles_per_hour,2875.8,67.89
+Peak,fixed-time (Webster),average_waiting_time_s,15.03,1.27
+Peak,fixed-time (Webster),average_queue_length_vehicles,3.0,0.29
+Peak,fixed-time (Webster),throughput_vehicles_per_hour,2835.6,67.41
+Peak,queue-responsive,average_waiting_time_s,13.86,0.83
+Peak,queue-responsive,average_queue_length_vehicles,2.77,0.21
+Peak,queue-responsive,throughput_vehicles_per_hour,2852.4,64.72
+Peak,vehicle-actuated,average_waiting_time_s,14.28,1.15
+Peak,vehicle-actuated,average_queue_length_vehicles,2.86,0.27
+Peak,vehicle-actuated,throughput_vehicles_per_hour,2860.8,62.02
+Uneven,fixed-time,average_waiting_time_s,21.88,7.07
+Uneven,fixed-time,average_queue_length_vehicles,3.17,1.06
+Uneven,fixed-time,throughput_vehicles_per_hour,2065.8,75.27
+Uneven,fixed-time (Webster),average_waiting_time_s,12.48,1.88
+Uneven,fixed-time (Webster),average_queue_length_vehicles,1.79,0.28
+Uneven,fixed-time (Webster),throughput_vehicles_per_hour,2067.6,78.96
+Uneven,queue-responsive,average_waiting_time_s,12.09,0.87
+Uneven,queue-responsive,average_queue_length_vehicles,1.75,0.15
+Uneven,queue-responsive,throughput_vehicles_per_hour,2058.0,74.8
+Uneven,vehicle-actuated,average_waiting_time_s,16.68,7.38
+Uneven,vehicle-actuated,average_queue_length_vehicles,2.44,1.13
+Uneven,vehicle-actuated,throughput_vehicles_per_hour,2044.2,79.65
+Chaos,fixed-time,average_waiting_time_s,125.2,7.3
+Chaos,fixed-time,average_queue_length_vehicles,50.41,3.24
+Chaos,fixed-time,throughput_vehicles_per_hour,4194.6,60.58
+Chaos,fixed-time (Webster),average_waiting_time_s,109.63,6.34
+Chaos,fixed-time (Webster),average_queue_length_vehicles,44.28,2.88
+Chaos,fixed-time (Webster),throughput_vehicles_per_hour,4513.2,53.56
+Chaos,queue-responsive,average_waiting_time_s,156.58,7.01
+Chaos,queue-responsive,average_queue_length_vehicles,62.99,3.34
+Chaos,queue-responsive,throughput_vehicles_per_hour,3663.0,57.34
+Chaos,vehicle-actuated,average_waiting_time_s,115.76,7.26
+Chaos,vehicle-actuated,average_queue_length_vehicles,47.73,2.68
+Chaos,vehicle-actuated,throughput_vehicles_per_hour,4296.6,69.6
+One road overloaded,fixed-time,average_waiting_time_s,67.2,8.35
+One road overloaded,fixed-time,average_queue_length_vehicles,14.2,1.83
+One road overloaded,fixed-time,throughput_vehicles_per_hour,2365.2,66.14
+One road overloaded,fixed-time (Webster),average_waiting_time_s,25.22,5.57
+One road overloaded,fixed-time (Webster),average_queue_length_vehicles,4.82,1.11
+One road overloaded,fixed-time (Webster),throughput_vehicles_per_hour,2694.6,75.5
+One road overloaded,queue-responsive,average_waiting_time_s,26.97,4.04
+One road overloaded,queue-responsive,average_queue_length_vehicles,5.15,0.81
+One road overloaded,queue-responsive,throughput_vehicles_per_hour,2692.8,77.35
+One road overloaded,vehicle-actuated,average_waiting_time_s,46.11,7.92
+One road overloaded,vehicle-actuated,average_queue_length_vehicles,9.56,1.77
+One road overloaded,vehicle-actuated,throughput_vehicles_per_hour,2466.0,82.88

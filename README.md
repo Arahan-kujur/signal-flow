@@ -53,3 +53,9 @@ godot --headless --path godot_traffic_sim --script res://scripts/extension_check
 ```
 
 This is a simplified educational model of a generic junction. It is not advice for real traffic control.
+
+## Full project files
+
+`pp-project/` holds the whole Personal Project working folder: planning documents, research, success criteria, product plan and timeline, Criterion A–C documents, report drafts and backups, poster files and the scripts used to build them.
+
+To protect other people, the expert, supervisor and coordinator are named only by role, unblurred screenshots of their emails are left out, and other students' exemplar reports and IB-copyrighted guides are not included. Files over GitHub's 100 MB limit (the app builds) are on the Releases page instead.

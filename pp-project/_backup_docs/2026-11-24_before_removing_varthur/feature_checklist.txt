@@ -1,0 +1,69 @@
+Feature checklist (Size / Product Goal)
+=====================================
+IN SCOPE (present in build):
+[x] Single four-approach junction
+[x] Three strategies: fixed-time, queue-responsive, vehicle-actuated
+[x] Four traffic scenarios: Normal, Peak, Uneven, Chaos
+[x] Every scenario stated as a share of what the junction can actually discharge
+    (33% / 56% / 78% / 111%), worked out from the signal timings rather than guessed
+[x] Chaos is deliberately past capacity, which is what exposed the finding that
+    queue-responsive signals do WORSE than a fixed timer once every queue is long
+[x] Turning movements: left / straight / right (25 / 55 / 20 split)
+[x] Right turns cost an extra second and block the queue behind them
+[x] Three vehicle kinds: car, truck, bus (same shared lane)
+[x] Custom fleet mix and minimum green in the 3D demo
+[x] Three driver behaviour modes: Rule-following, Free-left, Real-world
+    (3D label for Real-world is Realistic). Rule-following never enters on red.
+    Free-left is the only left-on-red mode (give-way, no timeout). Realistic adds
+    a one-shot right jump after ~25 s on red for a fixed share of those drivers.
+[x] Metrics: waiting time, queue length, throughput
+[x] Waiting time reported separately for left / straight / right turns
+[x] Counts of cars entering on red, split into free lefts and red-jumping right turns
+[x] Visual Godot demo with labels, curved turning paths and a roof arrow per movement
+[x] Ships as one standalone .exe (104 MB) that runs with nothing installed - no Godot,
+    no Python, no internet, no admin rights
+[x] Left-hand traffic layout: every approach keeps left, so left turns are the free ones
+[x] Cars keep a gap in the queue and give way before entering the junction (no driving through each other)
+[x] Junction box wide enough to turn in, with a clear margin between passing and giving way
+[x] Marked roads: centre lines, stop lines, kerbs, three-aspect signal heads
+[x] Readable on-screen results: headline numbers in large type, a colour-coded queue
+    bar per approach beside its signal, and a live graph of the average wait
+[x] Clickable buttons for every setting, with the active one held down, so a viewer
+    does not need to be told the keyboard shortcuts
+[x] Comparison graphs (Matplotlib), including behaviour and turning-movement graphs
+[x] Compare all — same seed in the 3D demonstration (180 ticks, all three strategies)
+[x] Paired-seed experiments (>=10 seeds, 360 runs)
+
+OUT OF SCOPE (excluded):
+[x] Separate turn lanes / filter arrows / protected turn phases — excluded
+[x] Multi-junction networks — excluded
+[x] Live maps / traffic APIs — excluded
+[x] AI / learning controllers — excluded
+[x] Pedestrians and two-wheelers filtering through gaps — excluded
+
+Primary research (parent/sibling driver interview, 26 Aug 2026):
+[x] Uneven scenario reflects clearly uneven peak queues (Varthur / east Bengaluru area)
+[x] HUD shows queue length, wait time, throughput
+[x] Signal strategy change visible when queue-responsive / actuated switches phase
+[x] Fixed-time vs queue-responsive comparison via Compare all — same seed, keys 1/2, and Python experiments
+[x] Turning movements were my decision. The parent listed turning vehicles, pedestrians
+    and buses as reasons a school sim should not be treated as real traffic advice.
+    I added left/right turns because a straight-only junction is not the system I see;
+    pedestrians and buses remain out of scope
+[x] README states educational model — not real traffic advice / prediction
+
+Checks that back these up (not just claims):
+[x] tests/test_junction_geometry.py - 19 tests on the lane layout, including that every
+    approach really is on the left of its own road, that a "left" turn really goes left,
+    and that the body of a turning car stays on the road and not just its centre line
+[x] tests/test_scenario_rates.py - reads the arrival rates straight out of the Godot
+    script and compares them to the Python model. They had drifted: the demo was
+    running about 20% quieter than the experiments and nothing had noticed
+[x] godot_traffic_sim/scenes/overlap_check.tscn - steps all 9 strategy x behaviour
+    combinations on 3 fixed seeds under both Peak and Chaos traffic, and fails if any
+    two cars overlap, if a car leaves the road, or if traffic stops moving. Last run:
+    54 cases, 115 million pairwise checks, 0 overlaps, closest 3.4 m between cars
+    2.9 m long, 2499 cars through, 436 of them giving way first, no stalls
+    (full output in evidence/overlap_check.txt)
+[x] evidence/junction_layout.png - diagram of all twelve movements, generated from the
+    same numbers the Godot scene uses

@@ -1,0 +1,36 @@
+Further development after the product deadline
+==============================================
+Every run: 120 s warm-up (not measured) + 600 s measured, 10 paired seeds, 95% CI = t(9) x sd / sqrt(10).
+
+TIPPING POINT: queue-responsive has a higher average wait than plain fixed-time at every load from 60% of capacity upwards (beyond doubt, 95% CIs apart, from 70%).
+  Vehicle-actuated loses to plain fixed-time between 60% and 95%, then draws level or edges ahead once the junction overflows (100%+).
+  Webster-timed fixed-time is the best of all four methods from 85% upwards.
+
+Webster timings used (cycle s, green NS s, green EW s):
+  Normal               (30, 11, 11)
+  Peak                 (33, 12, 12)
+  Uneven               (31, 17, 8)
+  Chaos                (120, 56, 56)
+  One road overloaded  (45, 28, 9)
+
+Scenario              Strategy                    Wait (s)    95% CI
+Normal                fixed-time                      12.6      ±0.4
+Normal                fixed-time (Webster)             9.2      ±0.3
+Normal                queue-responsive                 9.2      ±0.7
+Normal                vehicle-actuated                 8.7      ±0.5
+Peak                  fixed-time                      15.4      ±0.4
+Peak                  fixed-time (Webster)            15.0      ±1.3
+Peak                  queue-responsive                13.9      ±0.8
+Peak                  vehicle-actuated                14.3      ±1.1
+Uneven                fixed-time                      21.9      ±7.1
+Uneven                fixed-time (Webster)            12.5      ±1.9
+Uneven                queue-responsive                12.1      ±0.9
+Uneven                vehicle-actuated                16.7      ±7.4
+Chaos                 fixed-time                     125.2      ±7.3
+Chaos                 fixed-time (Webster)           109.6      ±6.3
+Chaos                 queue-responsive               156.6      ±7.0
+Chaos                 vehicle-actuated               115.8      ±7.3
+One road overloaded   fixed-time                      67.2      ±8.3
+One road overloaded   fixed-time (Webster)            25.2      ±5.6
+One road overloaded   queue-responsive                27.0      ±4.0
+One road overloaded   vehicle-actuated                46.1      ±7.9

@@ -1,0 +1,39 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
+[application]
+
+config/name="PP Traffic Junction Sim"
+config/description="Educational discrete-time traffic junction simulation (generic 4-approach signalised junction)."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1480
+window/size/viewport_height=920
+window/size/mode=2
+window/size/window_width_override=1280
+window/size/window_height_override=800
+; The readout needs about 1430x890 to lay out, so it is laid out at 1480x920 and
+; scaled to whatever window it ends up in. On a 1280x800 laptop it shrinks slightly
+; instead of the controls running off the bottom. "expand" keeps the 3D view
+; undistorted.
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2

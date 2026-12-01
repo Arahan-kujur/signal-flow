@@ -1,0 +1,68 @@
+PP Traffic Junction Sim - standalone Windows build
+==================================================
+
+Just double-click "PP Traffic Junction Sim.exe". Nothing needs installing:
+no extra 3D software, no Python, and no internet connection.
+
+Windows may show a blue "Windows protected your PC" box the first time.
+That appears for any program without a paid code-signing certificate, which
+a school project does not have. Click "More info" then "Run anyway".
+
+Controls
+--------
+Everything is on the buttons along the bottom of the window, so you can just click.
+The keyboard does the same things:
+
+  Right-mouse drag  Orbit the camera around the junction
+  Scroll wheel      Zoom in / out
+  1 / 2 / 3         Strategy: fixed-time / queue-responsive / vehicle-actuated
+  N / P / U / C     Traffic: Normal / Peak / Uneven / Chaos
+  B                 Driver behaviour: Rule-following / Free-left / Realistic
+  Space             Pause / resume
+  R                 Restart with a new random seed
+  Esc / Alt+F4      Quit
+
+The dark cards are optional. Use the SHOW buttons at the top
+(Info, Queues, Results, Compare, Graph, Controls) to turn each one on or off.
+
+Worth trying
+------------
+Press C for Chaos. More cars arrive than the junction can ever clear, so the queues
+just keep growing - the "Demand" line turns red and tells you it is past capacity.
+Then press Compare all — same seed (or open the Compare card). That runs all three
+signal methods for 180 ticks on the same arrivals and puts waiting time, cars done,
+longest queue, flow, leftover queue, turns, green share, and phase swaps in one
+table. Switching 1 / 2 / 3 restarts a live run, so Compare all is how you actually
+read the three methods together.
+
+In Chaos, queue-responsive often looks worse than the plain fixed timer. Chasing
+the longest queue stops working when every queue is long, because the signals end
+up changing constantly and wasting time on amber.
+
+Press B to cycle drivers. Rule-following is green-go / red-stop (a left roof-arrow
+is a left turn on green, not a free left). Free-left is the only left-on-red mode,
+and those cars give way until the box is clear. Realistic keeps that, plus a few
+right-turners who jump after waiting about 25 seconds on red.
+
+What you are looking at
+-----------------------
+A generic four-approach signalised junction with left-hand traffic, inspired by
+congestion in the Varthur / east Bengaluru area. It is not a replica of one real
+signal. The arrow on each car's roof shows where it intends to go:
+left, straight, or right.
+
+On the left, each approach has a queue bar next to its signal colour - green while
+it is coping, amber, then red. On the right are the two numbers the whole project
+is about: average waiting time and throughput. Wait is shown in simulated seconds.
+While the run is live, that average includes cars still in the queue as well as
+cars that have already left. The graph covers the last 90 simulated seconds.
+
+Cars queue behind each other and give way before entering the junction, so they
+never drive through one another.
+
+This is a simplified educational model, not advice for real traffic control.
+A lower wait in the Realistic driver mode is not a recommendation to break a red
+light. Pedestrians and buses are not modelled.
+
+This package is the standalone demonstration. Python experiments and graphs, if
+they are part of the submission, are separate from this file.
